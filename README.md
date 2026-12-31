@@ -1,14 +1,45 @@
+
 # Public Transit Analytics
+## Passenger Demand Analysis and Predictive Modelling
 
-Passenger demand analysis and predictive modelling for public transit.
+**Module:** CCS3309 – Big Data
 
-## Project structure
+**Group:** 01 – Datastrophe
 
-- `dataset/` — raw, reference, and sample data
-- `src/` — ingestion, preprocessing, analytics, modelling, and benchmarking
-- `notebooks/` — exploratory analysis and modelling notebooks
-- `hive/` — Hive database, table, and query definitions
-- `results/` — generated visualizations, metrics, predictions, clusters, and benchmarks
-- `docs/`, `proposal/`, `presentation/`, and `report/` — project documentation and deliverables
+### Project Overview
 
-See `dataset/README.md` for dataset placement and handling guidance.
+A Big Data analytics project that analyses historical
+Chicago public transportation passenger demand and
+develops predictive models using CTA rail, bus,
+historical weather and holiday datasets.
+
+### Technologies
+
+- Python
+- Hadoop HDFS
+- Apache Spark
+- PySpark
+- Apache Hive
+- Spark MLlib
+- Docker
+- Jupyter Notebook
+- GitHub
+
+### Dataset Sources
+
+1. CTA Rail Daily Ridership
+2. CTA Bus Daily Ridership
+3. Chicago Historical Weather
+4. Chicago Public Holidays
+5. CTA L Station Reference Data
+
+### Team Members
+
+- Member 01 – Data Engineering
+- Member 02 – Analytics and Visualization
+- Member 03 – Machine Learning
+
+### Project Status
+
+Dataset preparation completed.
+Environment setup in progress.

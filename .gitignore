@@ -1,14 +1,31 @@
-.env
+
+# Python
+__pycache__/
+*.pyc
 .venv/
 venv/
-__pycache__/
-*.py[cod]
+.env
+
+# Jupyter
 .ipynb_checkpoints/
-data/
+
+# Large raw datasets
 dataset/raw/*
 !dataset/raw/.gitkeep
-results/*
-!results/**/.gitkeep
-!results/.gitkeep
+
+# Generated data
+data/processed/
+spark-warehouse/
+metastore_db/
+
+# Hadoop and Spark temporary files
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
 .DS_Store
 Thumbs.db
