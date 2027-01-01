@@ -1,10 +1,15 @@
-"""Shared project paths."""
 
-from pathlib import Path
+HDFS_BASE = "/transit"
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DATASET_DIR = PROJECT_ROOT / "dataset"
-RAW_DATA_DIR = DATASET_DIR / "raw"
-REFERENCE_DATA_DIR = DATASET_DIR / "reference"
-SAMPLE_DATA_DIR = DATASET_DIR / "samples"
-RESULTS_DIR = PROJECT_ROOT / "results"
+RAW_RAIL = f"{HDFS_BASE}/raw/rail"
+RAW_BUS = f"{HDFS_BASE}/raw/bus"
+RAW_WEATHER = f"{HDFS_BASE}/raw/weather"
+RAW_HOLIDAYS = f"{HDFS_BASE}/raw/holidays"
+
+CURATED_RAIL = f"{HDFS_BASE}/curated/rail"
+CURATED_BUS = f"{HDFS_BASE}/curated/bus"
+CURATED_WEATHER = f"{HDFS_BASE}/curated/weather"
+CURATED_HOLIDAYS = f"{HDFS_BASE}/curated/holidays"
+
+CURATED_RAIL_ENRICHED = f"{HDFS_BASE}/curated/combined/rail"
+CURATED_BUS_ENRICHED = f"{HDFS_BASE}/curated/combined/bus"

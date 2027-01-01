@@ -1,0 +1,173 @@
+PUBLIC TRANSIT ANALYTICS
+CONSOLIDATED DATA QUALITY REPORT
+===========================================================================
+Generated: 2027-01-01T04:51:09.488177
+
+OVERALL SUMMARY
+---------------------------------------------------------------------------
+Datasets: 12
+Passed: 7
+Warnings: 5
+Failed: 0
+Total records: 7,469,718
+Total null values: 4,807,680
+Total duplicates: 0
+
+DATASET DETAILS
+===========================================================================
+
+RAW / BUS
+---------------------------------------------------------------------------
+Path: hdfs://localhost:8020/transit/raw/bus
+Format: CSV
+Records: 1,131,237
+Columns: 4
+Null values: 0
+Duplicates: 0
+Date column: date
+Minimum date: 2001-01-01
+Maximum date: 2026-10-31
+Status: PASS
+
+RAW / HOLIDAYS
+---------------------------------------------------------------------------
+Path: hdfs://localhost:8020/transit/raw/holidays
+Format: CSV
+Records: 440
+Columns: 3
+Null values: 0
+Duplicates: 0
+Date column: holiday_date
+Minimum date: 2000-01-01
+Maximum date: 2030-12-25
+Status: PASS
+
+RAW / RAIL
+---------------------------------------------------------------------------
+Path: hdfs://localhost:8020/transit/raw/rail
+Format: CSV
+Records: 1,346,639
+Columns: 5
+Null values: 0
+Duplicates: 0
+Date column: date
+Minimum date: 2001-01-01
+Maximum date: 2026-10-31
+Status: PASS
+
+RAW / WEATHER
+---------------------------------------------------------------------------
+Path: hdfs://localhost:8020/transit/raw/weather
+Format: CSV
+Records: 9,437
+Columns: 6
+Null values: 0
+Duplicates: 0
+Date column: Not detected
+Minimum date: N/A
+Maximum date: N/A
+Status: WARNING
+
+CURATED / BUS
+---------------------------------------------------------------------------
+Path: hdfs://localhost:8020/transit/curated/bus
+Format: PARQUET
+Records: 1,131,237
+Columns: 6
+Null values: 0
+Duplicates: 0
+Date column: service_date
+Minimum date: 2001-01-01
+Maximum date: 2026-10-31
+Status: PASS
+
+CURATED / HOLIDAYS
+---------------------------------------------------------------------------
+Path: hdfs://localhost:8020/transit/curated/holidays
+Format: PARQUET
+Records: 440
+Columns: 6
+Null values: 0
+Duplicates: 0
+Date column: holiday_date
+Minimum date: 2000-01-01
+Maximum date: 2030-12-25
+Status: PASS
+
+CURATED / RAIL
+---------------------------------------------------------------------------
+Path: hdfs://localhost:8020/transit/curated/rail
+Format: PARQUET
+Records: 1,345,403
+Columns: 7
+Null values: 0
+Duplicates: 0
+Date column: service_date
+Minimum date: 2001-01-01
+Maximum date: 2026-10-31
+Status: PASS
+
+CURATED / WEATHER
+---------------------------------------------------------------------------
+Path: hdfs://localhost:8020/transit/curated/weather
+Format: PARQUET
+Records: 9,435
+Columns: 8
+Null values: 0
+Duplicates: 0
+Date column: service_date
+Minimum date: 2001-01-01
+Maximum date: 2026-10-31
+Status: PASS
+
+INTEGRATED / BUS
+---------------------------------------------------------------------------
+Path: hdfs://localhost:8020/transit/integrated/bus
+Format: PARQUET
+Records: 1,131,237
+Columns: 14
+Null values: 2,183,654
+Duplicates: 0
+Date column: service_date
+Minimum date: 2001-01-01
+Maximum date: 2026-10-31
+Status: WARNING
+
+INTEGRATED / RAIL
+---------------------------------------------------------------------------
+Path: hdfs://localhost:8020/transit/integrated/rail
+Format: PARQUET
+Records: 1,345,403
+Columns: 15
+Null values: 2,587,842
+Duplicates: 0
+Date column: service_date
+Minimum date: 2001-01-01
+Maximum date: 2026-10-31
+Status: WARNING
+
+FEATURES / BUS
+---------------------------------------------------------------------------
+Path: hdfs://localhost:8020/transit/features/bus
+Format: PARQUET
+Records: 9,405
+Columns: 31
+Null values: 18,092
+Duplicates: 0
+Date column: service_date
+Minimum date: 2001-01-31
+Maximum date: 2026-10-31
+Status: WARNING
+
+FEATURES / RAIL
+---------------------------------------------------------------------------
+Path: hdfs://localhost:8020/transit/features/rail
+Format: PARQUET
+Records: 9,405
+Columns: 31
+Null values: 18,092
+Duplicates: 0
+Date column: service_date
+Minimum date: 2001-01-31
+Maximum date: 2026-10-31
+Status: WARNING

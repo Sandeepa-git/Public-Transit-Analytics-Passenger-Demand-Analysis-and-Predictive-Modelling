@@ -1,0 +1,13 @@
+﻿category,dataset,format,path,records,columns,null_values,duplicate_records,date_column,min_date,max_date,status,errors
+RAW,BUS,CSV,hdfs://localhost:8020/transit/raw/bus,1131237,4,0,0,date,2001-01-01,2026-10-31,PASS,
+RAW,HOLIDAYS,CSV,hdfs://localhost:8020/transit/raw/holidays,440,3,0,0,holiday_date,2000-01-01,2030-12-25,PASS,
+RAW,RAIL,CSV,hdfs://localhost:8020/transit/raw/rail,1346639,5,0,0,date,2001-01-01,2026-10-31,PASS,
+RAW,WEATHER,CSV,hdfs://localhost:8020/transit/raw/weather,9437,6,0,0,,,,WARNING,
+CURATED,BUS,PARQUET,hdfs://localhost:8020/transit/curated/bus,1131237,6,0,0,service_date,2001-01-01,2026-10-31,PASS,
+CURATED,HOLIDAYS,PARQUET,hdfs://localhost:8020/transit/curated/holidays,440,6,0,0,holiday_date,2000-01-01,2030-12-25,PASS,
+CURATED,RAIL,PARQUET,hdfs://localhost:8020/transit/curated/rail,1345403,7,0,0,service_date,2001-01-01,2026-10-31,PASS,
+CURATED,WEATHER,PARQUET,hdfs://localhost:8020/transit/curated/weather,9435,8,0,0,service_date,2001-01-01,2026-10-31,PASS,
+INTEGRATED,BUS,PARQUET,hdfs://localhost:8020/transit/integrated/bus,1131237,14,2183654,0,service_date,2001-01-01,2026-10-31,WARNING,
+INTEGRATED,RAIL,PARQUET,hdfs://localhost:8020/transit/integrated/rail,1345403,15,2587842,0,service_date,2001-01-01,2026-10-31,WARNING,
+FEATURES,BUS,PARQUET,hdfs://localhost:8020/transit/features/bus,9405,31,18092,0,service_date,2001-01-31,2026-10-31,WARNING,
+FEATURES,RAIL,PARQUET,hdfs://localhost:8020/transit/features/rail,9405,31,18092,0,service_date,2001-01-31,2026-10-31,WARNING,

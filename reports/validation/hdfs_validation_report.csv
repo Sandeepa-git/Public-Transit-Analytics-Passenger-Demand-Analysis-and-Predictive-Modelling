@@ -1,0 +1,13 @@
+category,dataset,format,records,columns,null_values,expected_null_values,unexpected_null_values,duplicate_records,duplicate_check_type,duplicate_key_columns,duplicate_audit_status,duplicate_audit_details,holiday_consistency_issues,status,error
+RAW,BUS,csv,1131237,4,0,0,0,0,FULL_ROW,,NOT_REQUIRED,,0,PASS,
+RAW,RAIL,csv,1346639,5,0,0,0,618,BUSINESS_KEY,"station_id,date",PASS,conflict_groups=618; raw_conflict_rows=1236; quarantine_rows=1236; missing_quarantine_rows=0; unexpected_quarantine_rows=0; raw_duplicate_excess=618; expected_duplicate_excess=618,0,PASS,
+RAW,WEATHER,csv,9437,6,0,0,0,0,FULL_ROW,,NOT_REQUIRED,,0,PASS,
+RAW,HOLIDAYS,csv,440,3,0,0,0,0,FULL_ROW,,NOT_REQUIRED,,0,PASS,
+CURATED,BUS,parquet,1131237,6,0,0,0,0,FULL_ROW,,NOT_REQUIRED,,0,PASS,
+CURATED,RAIL,parquet,1345403,7,0,0,0,0,BUSINESS_KEY,"station_id,service_date",NOT_REQUIRED,,0,PASS,
+CURATED,WEATHER,parquet,9435,8,0,0,0,0,FULL_ROW,,NOT_REQUIRED,,0,PASS,
+CURATED,HOLIDAYS,parquet,440,6,0,0,0,0,FULL_ROW,,NOT_REQUIRED,,0,PASS,
+INTEGRATED,BUS,parquet,1131237,14,2183654,2183654,0,0,FULL_ROW,,NOT_REQUIRED,,0,PASS,
+INTEGRATED,RAIL,parquet,1345403,15,2587842,2587842,0,0,FULL_ROW,,NOT_REQUIRED,,0,PASS,
+FEATURES,BUS,parquet,9405,31,18092,18092,0,0,FULL_ROW,,NOT_REQUIRED,,0,PASS,
+FEATURES,RAIL,parquet,9405,31,18092,18092,0,0,FULL_ROW,,NOT_REQUIRED,,0,PASS,

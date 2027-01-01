@@ -1,0 +1,43 @@
+
+services:
+  namenode:
+    image: student-hadoop:3.4.2
+    build:
+      context: ./apache-hadoop
+      dockerfile: Dockerfile
+    hostname: namenode
+    command: ["hdfs", "namenode"]
+    ports:
+      - "9870:9870"
+      - "8020:8020"
+    env_file:
+      - path: ./apache-hadoop/config
+        format: raw
+    environment:
+      ENSURE_NAMENODE_DIR: "/tmp/hadoop-hadoop/dfs/name"
+    volumes:
+      - namenode_data:/tmp/hadoop-hadoop/dfs/name
+    mem_limit: 1200m
+    restart: unless-stopped
+
+  datanode:
+    image: student-hadoop:3.4.2
+    hostname: datanode
+    command: ["hdfs", "datanode"]
+    env_file:
+      - path: ./apache-hadoop/config
+        format: raw
+    environment:
+      HDFS-SITE.XML_dfs.datanode.hostname: "host.docker.internal"
+    ports:
+      - "9866:9866"
+    volumes:
+      - datanode_data:/tmp/hadoop-hadoop/dfs/data
+    mem_limit: 1200m
+    depends_on:
+      - namenode
+    restart: unless-stopped
+
+volumes:
+  namenode_data:
+  datanode_data:
